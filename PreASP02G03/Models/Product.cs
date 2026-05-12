@@ -1,0 +1,14 @@
+﻿namespace PreASP02G03.Models
+{
+    public class Product
+    {
+        public Product(int id, string name)
+        {
+            Id = id;
+            Name = name;
+        }
+
+        public int Id { get; set; }
+        public string Name { get; set; }
+    }
+}

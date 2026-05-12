@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Product> 
+@*Model*@
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+@if(Model == null || !Model.Any())
+{
+    <h2>No Products Found</h2>
+}
+else
+{
+    <ul>
+        @foreach(var p in Model)
+        {
+            <li>
+                @p.Id  @p.Name
+            </li>
+        }
+    </ul>
+}
+
+
+
+
+
